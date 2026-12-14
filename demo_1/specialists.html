@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Специалисты — ПроТренеров</title>
+<meta name="description" content="ПроТренеров — каталог спортивных заведений, услуг и тренеров.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-1">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark"></span>ПроТренеров</a>
+    <nav class="nav">
+      <a href="index.html" class="">Главная</a>
+      <a href="trainings.html" class="">Тренировки</a>
+      <a href="specialists.html" class="active">Специалисты</a>
+      <a href="blog.html" class="">Полезно знать</a>
+    </nav>
+    <div class="header-tools">
+      <label class="city"><span class="visually-hidden">Город</span>
+        <select><option selected>Москва</option><option>Санкт-Петербург</option><option>Казань</option><option>Екатеринбург</option><option>Новосибирск</option></select>
+      </label>
+      <a class="btn btn-ghost" href="for-owners.html">Для владельцев</a>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs"><a href="index.html">Главная</a> / Специалисты</nav>
+    <h1>Тренеры и инструкторы</h1>
+    <p class="muted">Тренер может работать в зале или самостоятельно — оба варианта в каталоге</p>
+  </div>
+</section>
+<section class="wrap layout">
+  <aside class="sidebar">
+    <form class="filters" data-filter-form>
+      <div class="filter-search"><input type="search" name="q" placeholder="Имя или направление"></div>
+      <fieldset><legend>Направление</legend>
+        <label class="check"><input type="checkbox" name="tag" value="Бокс"><span>Бокс</span></label><label class="check"><input type="checkbox" name="tag" value="Йога"><span>Йога</span></label><label class="check"><input type="checkbox" name="tag" value="Кроссфит"><span>Кроссфит</span></label><label class="check"><input type="checkbox" name="tag" value="Пилатес"><span>Пилатес</span></label><label class="check"><input type="checkbox" name="tag" value="Единоборства"><span>Единоборства</span></label><label class="check"><input type="checkbox" name="tag" value="Стретчинг"><span>Стретчинг</span></label>
+      </fieldset>
+      <fieldset><legend>Район</legend>
+        <label class="check"><input type="checkbox" name="district" value="Хамовники"><span>Хамовники</span></label><label class="check"><input type="checkbox" name="district" value="Патриаршие пруды"><span>Патриаршие пруды</span></label><label class="check"><input type="checkbox" name="district" value="Басманный"><span>Басманный</span></label><label class="check"><input type="checkbox" name="district" value="Чистые пруды"><span>Чистые пруды</span></label>
+      </fieldset>
+      <fieldset><legend>Опыт</legend>
+        <select name="exp">
+          <option value="">Любой</option>
+          <option value="5">от 5 лет</option>
+          <option value="8">от 8 лет</option>
+          <option value="10">от 10 лет</option>
+        </select>
+      </fieldset>
+      <fieldset><legend>Формат</legend>
+        <label class="check"><input type="checkbox" name="format" value="инд"><span>Индивидуально</span></label><label class="check"><input type="checkbox" name="format" value="группа"><span>Группы</span></label><label class="check"><input type="checkbox" name="format" value="онлайн"><span>Онлайн</span></label>
+      </fieldset>
+    </form></aside>
+  <div class="content">
+    <div class="list-toolbar">
+      <span>Найдено: <strong data-count>4</strong></span>
+      <label class="sort">Сортировка
+        <select name="sort" data-sort>
+          <option value="rating">по рейтингу</option>
+          <option value="price">по цене</option>
+        </select>
+      </label>
+    </div>
+    <div class="grid grid-2" data-list>
+  <a class="card card-trainer" href="trainer-1.html" data-card
+     data-district="Хамовники" data-format="инд группа"
+     data-exp="12" data-price="3500" data-rating="4.9" data-tag="Бокс Единоборства">
+    <div class="ph " style="--h:20"><span>Игорь Соколов</span></div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="type">Тренер по боксу</span>
+        <span class="rating">★ 4.9 <em>87</em></span>
+      </div>
+      <h3>Игорь Соколов</h3>
+      <p class="muted">Хамовники · опыт 12 лет</p>
+      <div class="tags"><span class="tag">Бокс</span><span class="tag">Единоборства</span></div>
+      <div class="card-foot">
+        <span class="price">3 500 ₽ / занятие</span>
+        <span class="go">Профиль →</span>
+      </div>
+    </div>
+  </a>
+  <a class="card card-trainer" href="trainer-2.html" data-card
+     data-district="Патриаршие пруды" data-format="группа инд онлайн"
+     data-exp="8" data-price="2800" data-rating="4.9" data-tag="Йога Стретчинг">
+    <div class="ph " style="--h:120"><span>Анна Морозова</span></div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="type">Преподаватель йоги</span>
+        <span class="rating">★ 4.9 <em>124</em></span>
+      </div>
+      <h3>Анна Морозова</h3>
+      <p class="muted">Патриаршие пруды · опыт 8 лет</p>
+      <div class="tags"><span class="tag">Йога</span><span class="tag">Стретчинг</span></div>
+      <div class="card-foot">
+        <span class="price">2 800 ₽ / занятие</span>
+        <span class="go">Профиль →</span>
+      </div>
+    </div>
+  </a>
+  <a class="card card-trainer" href="trainer-3.html" data-card
+     data-district="Басманный" data-format="группа инд"
+     data-exp="6" data-price="3000" data-rating="4.7" data-tag="Кроссфит Тренажёрный зал">
+    <div class="ph " style="--h:260"><span>Дмитрий Крылов</span></div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="type">Тренер по кроссфиту</span>
+        <span class="rating">★ 4.7 <em>56</em></span>
+      </div>
+      <h3>Дмитрий Крылов</h3>
+      <p class="muted">Басманный · опыт 6 лет</p>
+      <div class="tags"><span class="tag">Кроссфит</span><span class="tag">Тренажёрный зал</span></div>
+      <div class="card-foot">
+        <span class="price">3 000 ₽ / занятие</span>
+        <span class="go">Профиль →</span>
+      </div>
+    </div>
+  </a>
+  <a class="card card-trainer" href="trainer-4.html" data-card
+     data-district="Чистые пруды" data-format="группа инд онлайн"
+     data-exp="10" data-price="3200" data-rating="4.8" data-tag="Пилатес Стретчинг">
+    <div class="ph " style="--h:300"><span>Елена Ветрова</span></div>
+    <div class="card-body">
+      <div class="card-top">
+        <span class="type">Инструктор по пилатесу</span>
+        <span class="rating">★ 4.8 <em>93</em></span>
+      </div>
+      <h3>Елена Ветрова</h3>
+      <p class="muted">Чистые пруды · опыт 10 лет</p>
+      <div class="tags"><span class="tag">Пилатес</span><span class="tag">Стретчинг</span></div>
+      <div class="card-foot">
+        <span class="price">3 200 ₽ / занятие</span>
+        <span class="go">Профиль →</span>
+      </div>
+    </div>
+  </a></div>
+    <p class="empty" data-empty hidden>Ничего не нашлось. Попробуйте другой район или направление.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo logo-footer"><span class="logo-mark"></span>ПроТренеров</div>
+      <p class="muted small">Каталог заведений, услуг и тренеров. Демонстрационная версия интерфейса, данные вымышленные.</p>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <a href="trainings.html">Тренировки</a>
+      <a href="specialists.html">Специалисты</a>
+      <a href="blog.html">Полезно знать</a>
+    </div>
+    <div>
+      <h4>Заведениям</h4>
+      <a href="for-owners.html">Добавить заведение</a>
+      <a href="for-owners.html">Условия размещения</a>
+    </div>
+    <div>
+      <h4>Документы</h4>
+      <a href="#">Правила и политика данных</a>
+      <a href="#">О проекте</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom muted small">© 2026 ПроТренеров · демо-прототип</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
